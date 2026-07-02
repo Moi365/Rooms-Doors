@@ -1,0 +1,67 @@
+CÓMO PUBLICAR ROOMS & DOORS EN INTERNET (GRATIS)
+==================================================
+
+Tu juego es 100% estático (HTML + audio + imágenes), así que cualquier
+hosting gratuito de páginas estáticas sirve. Con cualquiera de estas
+opciones obtienes una URL pública fija, disponible 24/7 sin tener tu
+PC encendido, y con HTTPS (lo que además arregla la carga de texturas
+que fallaba al abrir el archivo con doble clic).
+
+QUÉ SUBIR
+---------
+Sube el CONTENIDO de esta carpeta (no hace falta comprimir salvo en itch.io):
+
+  index.html            (portada, redirige al juego)
+  rooms-and-doors.html  (el juego)
+  sounds/               (tus sonidos, si los tienes)
+  textures/             (tus caras de A-60, si las tienes)
+
+Los archivos LEEME.txt y PUBLICAR.txt no molestan, puedes subirlos o no.
+
+OPCIÓN 1 — NETLIFY (la más fácil, ~2 minutos)
+---------------------------------------------
+1. Entra en https://app.netlify.com/drop
+2. Crea una cuenta gratis si te la pide (vale con Google/GitHub/email).
+3. Arrastra esta carpeta entera a la zona de "Drop".
+4. En unos segundos te da una URL tipo:  https://algo-aleatorio.netlify.app
+5. Opcional: en Site settings > Domain management puedes cambiar el nombre
+   a algo como  rooms-and-doors-moises.netlify.app
+6. Para actualizar el juego: entra a tu sitio en Netlify > pestaña
+   "Deploys" > arrastra la carpeta otra vez.
+
+OPCIÓN 2 — GITHUB PAGES
+------------------------
+1. Crea una cuenta en https://github.com y un repositorio nuevo
+   (público), por ejemplo "rooms-and-doors".
+2. Sube todos los archivos de esta carpeta (botón "uploading an existing file").
+3. En el repositorio: Settings > Pages > Source: "Deploy from a branch",
+   Branch: main, carpeta "/ (root)" > Save.
+4. En 1-2 minutos tu juego estará en:
+   https://TU-USUARIO.github.io/rooms-and-doors/
+
+OPCIÓN 3 — ITCH.IO (escaparate de juegos)
+------------------------------------------
+1. Crea una cuenta en https://itch.io
+2. Upload new project > Kind of project: "HTML".
+3. Comprime esta carpeta en un .zip y súbelo. Marca la casilla
+   "This file will be played in the browser".
+4. En "Embed options" activa pantalla completa. Publica.
+   Tu juego tendrá página propia: https://tu-usuario.itch.io/rooms-and-doors
+
+DESPUÉS DE PUBLICAR
+-------------------
+- Comparte la URL: cualquiera con el enlace puede jugar desde su navegador.
+- El multijugador funciona por internet directamente: un jugador crea
+  sala, comparte el código de 5 letras, y los demás se unen desde la
+  misma URL, estén donde estén.
+- El récord (MEJOR SALA) se guarda en el navegador de cada jugador.
+
+NOTA SOBRE "IP PÚBLICA"
+-----------------------
+Publicar en un hosting es la forma segura de tener el juego "en una IP
+pública": la URL apunta a servidores del hosting, no a tu casa. Abrir
+puertos en tu router para servirlo desde tu PC expone tu red y tu IP
+personal, requiere el PC siempre encendido y muchas operadoras lo
+bloquean (CGNAT), así que no lo recomiendo. Si algún día quieres una
+URL temporal servida desde tu PC (por ejemplo para probar), dímelo y te
+preparo un túnel de Cloudflare.
